@@ -31,7 +31,7 @@
     "install": "^0.13.0",
     "jsonwebtoken": "^9.0.0",
     "mongoose": "^9.13.3",
-    "npm": "^11.18.0"
+    "npm": "^11.21.3"
   },
   "devDependencies": {
     "concurrently": "^5.0.2",
