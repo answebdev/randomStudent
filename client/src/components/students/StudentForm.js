@@ -6,6 +6,10 @@ const StudentForm = () => {
 
   const { addStudent, updateStudent, clearCurrent, current } = studentContext;
 
+  const [student, setStudent] = useState({
+    name: '',
+  });
+
   useEffect(() => {
     if (current !== null) {
       setStudent(current);
@@ -14,11 +18,7 @@ const StudentForm = () => {
         name: '',
       });
     }
-  }, [studentContext, current]);
-
-  const [student, setStudent] = useState({
-    name: '',
-  });
+  }, [current]);
 
   const { name } = student;
 
@@ -60,7 +60,11 @@ const StudentForm = () => {
       </div>
       {current && (
         <div>
-          <button className='btn btn-light btn-block' onClick={clearAll}>
+          <button
+            type='button'
+            className='btn btn-light btn-block'
+            onClick={clearAll}
+          >
             Clear
           </button>
         </div>

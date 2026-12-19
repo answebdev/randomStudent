@@ -81,7 +81,7 @@ const StudentState = (props) => {
       const res = await axios.put(
         `/api/students/${student._id}`,
         student,
-        config
+        config,
       );
 
       dispatch({

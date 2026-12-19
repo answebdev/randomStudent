@@ -3,7 +3,6 @@ const router = express.Router();
 const auth = require('../middleware/auth');
 const { check, validationResult } = require('express-validator');
 
-const User = require('../models/User');
 const Student = require('../models/Student');
 
 // @route   GET api/students
@@ -42,7 +41,6 @@ router.post(
       });
 
       const student = await newStudent.save();
-
       res.json(student);
     } catch (err) {
       console.error(err.message);
@@ -71,13 +69,14 @@ router.put('/:id', auth, async (req, res) => {
       return res.status(401).json({ msg: 'Not authorized' });
     }
 
-    student = await Student.findByIdAndUpdate(
+    await Student.findByIdAndUpdate(
       req.params.id,
       { $set: studentFields },
       { returnDocument: 'after' },
     );
 
-    res.json(student);
+    const freshStudent = await Student.findById(req.params.id);
+    res.json(freshStudent);
   } catch (err) {
     console.error(err.message);
     res.status(500).send('Server Error');
