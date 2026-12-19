@@ -4,16 +4,11 @@ const db = config.get('mongoURI');
 
 const connectDB = async () => {
   try {
-    await mongoose.connect(db, {
-      useNewUrlParser: true,
-      useCreateIndex: true,
-      useFindAndModify: false,
-      useUnifiedTopology: true,
-    });
+    await mongoose.connect(db);
 
     console.log('MongoDB Connected');
   } catch (err) {
-    console.error(err.messge);
+    console.error('MongoDB connection error:', err.message || err);
     process.exit(1);
   }
 };
