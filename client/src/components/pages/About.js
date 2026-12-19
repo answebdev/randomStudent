@@ -31,8 +31,8 @@ const About = () => {
         page.
       </p>
       <p className='my-1'>
-        &copy; 2020 Lucky Student | Lucky Student was created and developed
-        by&nbsp;
+        &copy; 2020-{new Date().getFullYear()} Lucky Student | Lucky Student was
+        created and developed by&nbsp;
         <a
           className='outside-links'
           href='https://adolfschmuck.com/'
