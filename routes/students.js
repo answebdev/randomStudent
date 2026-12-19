@@ -48,7 +48,7 @@ router.post(
       console.error(err.message);
       res.status(500).send('Server Error');
     }
-  }
+  },
 );
 
 // @route   PUT api/students/:id
@@ -74,7 +74,7 @@ router.put('/:id', auth, async (req, res) => {
     student = await Student.findByIdAndUpdate(
       req.params.id,
       { $set: studentFields },
-      { new: true }
+      { returnDocument: 'after' },
     );
 
     res.json(student);
@@ -98,7 +98,7 @@ router.delete('/:id', auth, async (req, res) => {
       return res.status(401).json({ msg: 'Not authorized' });
     }
 
-    await Student.findByIdAndRemove(req.params.id);
+    await Student.findByIdAndDelete(req.params.id);
 
     res.json({ msg: 'Student removed' });
   } catch (err) {
