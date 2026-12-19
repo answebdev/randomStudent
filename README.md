@@ -4,7 +4,7 @@
 
 Lucky Student is a full-stack MERN application that can be used in the classroom, and that allows teachers to select a student at random with the click of a button from their class roster. There are various ways for teachers to elicit responses from students in the classroom, such as calling on particular students by name, eliciting a response from the class as a whole, etc. Lucky Student is a tool can change things up in the classroom by displaying it on a screen and leaving it up to chance. Students get a kick out of wondering who will be called on next to answer questions. To use the app, users create an account and log in to add and save students to their roster. Names can also be edited and deleted. After users have added students to their roster, they can use the Generator feature to select a student at random with the click of a button. Lucky Student has complete CRUD functionality, as users can add and see the students, as well as edit and delete them.
 
-A complete backend API was built in order to interact with React, along with the use of React hooks. JSON Web tokens are used for authentication, and there is also validation, so if a user tries to register an email that is already taken, the user will get an alert saying that the user already exists. Both user and student names are stored in the MongoDB Atlas database. Other features include React Transition Group for fade animations, Font Awesome for the icons, a spinner GIF that is displayed when a page is loading, the use of SweetAlert instead of the default JavaScript alert message (see screen shot #5 below), the use of Open Graph meta tags to control how the application's URL is displayed when shared on social media (see screenshot #7 below), and more. The font used ('Raleway') comes from Google Fonts. The favicon was created on Canva. The animated effects come from Animate.css. Finally, a custom CSS file is used. Lucky Student was deployed using Heroku. 
+A complete backend API was built in order to interact with React, along with the use of React hooks. JSON Web tokens are used for authentication, and there is also validation, so if a user tries to register an email that is already taken, the user will get an alert saying that the user already exists. Both user and student names are stored in the MongoDB Atlas database. Other features include React Transition Group for fade animations, Font Awesome for the icons, a spinner GIF that is displayed when a page is loading, the use of SweetAlert instead of the default JavaScript alert message (see screen shot #5 below), the use of Open Graph meta tags to control how the application's URL is displayed when shared on social media (see screenshot #7 below), and more. The font used ('Raleway') comes from Google Fonts. The favicon was created on Canva. The animated effects come from Animate.css. Finally, a custom CSS file is used.
 
 # Technologies Used
 
@@ -26,9 +26,7 @@ https://lucky-student.com/
 
 # Lucky Student Demo Video
 
-You can watch a demo video here:
-
-https://drive.google.com/file/d/17FBhEFrC3Xtjt-E-yz6EzhT0A5T-NbPU/view
+To learn how to use Lucky Student, watch the [demo video](https://drive.google.com/file/d/17FBhEFrC3Xtjt-E-yz6EzhT0A5T-NbPU/view).
 
 # Screenshots
 
@@ -46,4 +44,4 @@ https://drive.google.com/file/d/17FBhEFrC3Xtjt-E-yz6EzhT0A5T-NbPU/view
 
 ![Screenshot 07](screenshots/lucky-student-screenshot07.png "Preview of Link when Shared on Social Media")
 
-[![Watch the video](screenshots/lucky-student-screenshot08.png "Lucky Student Demo Video")](https://drive.google.com/file/d/17FBhEFrC3Xtjt-E-yz6EzhT0A5T-NbPU/view)
+[![Watch the demo video](screenshots/lucky-student-demo-video-card.png "Lucky Student Demo Video")](https://gcccd.instructuremedia.com/embed/3849c166-e9e0-45d6-a1bf-00bcaac16f66)
