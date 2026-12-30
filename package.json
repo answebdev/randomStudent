@@ -33,7 +33,7 @@
     "express-validator": "^6.14.2",
     "install": "^0.13.0",
     "jsonwebtoken": "^9.0.0",
-    "mongoose": "^9.13.3",
+    "mongoose": "^9.13.5",
     "npm": "^11.21.3"
   },
   "devDependencies": {
